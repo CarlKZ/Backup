@@ -1190,19 +1190,19 @@
   "staticData": {
     "node:Gmail Trigger": {
       "Gmail Trigger": {
-        "lastTimeChecked": 1796742484,
+        "lastTimeChecked": 1796827190,
         "possibleDuplicates": [
-          "1a256329f1e53d28",
-          "1a24f30582812d63"
+          "1a25b3f9232dc2c9",
+          "1a256329f1e53d28"
         ]
       }
     },
     "node:Gmail Trigger1": {
       "Gmail Trigger1": {
-        "lastTimeChecked": 1796757281,
+        "lastTimeChecked": 1796850881,
         "possibleDuplicates": [
-          "1a257145d0364e10",
-          "1a2563365660889f"
+          "1a25ca895166edcf",
+          "1a25c42f9881dfc8"
         ]
       }
     }
